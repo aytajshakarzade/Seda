@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.ruff_cache/
+models/
+public/runtime/
+.env*
+*.log
+*.zip
+*.bin
+*.onnx
+*.wav
+.DS_Store

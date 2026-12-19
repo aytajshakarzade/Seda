@@ -1,0 +1,349 @@
+[
+  {
+    "id": "demo0",
+    "title": "Süni intellektə giriş",
+    "subject": "Kompüter elmləri",
+    "topics": "maşın öyrənməsi, məlumat, model",
+    "icon": "brain",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.839875,
+        "text": "Salam, bu gün süni intellektin gündəlik həyatımızda necə işlədiyini öyrənəcəyik.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 4.496125,
+        "end": 9.9374375,
+        "text": "Əvvəlcə maşın öyrənməsi anlayışına baxaq. Burada kompüter nümunələrdən qanunauyğunluqları tapır.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 10.5936875,
+        "end": 15.6064375,
+        "text": "Məsələn, telefonda çəkdiyiniz şəkilləri düşünün. Sizcə, telefon şəkildə pişik olduğunu necə bilir?",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 16.2626875,
+        "end": 20.2838125,
+        "text": "Bunun üçün hər pişiyin şəklini əvvəlcədən yadda saxlamaq lazımdır?",
+        "role": "student",
+        "speaker": 2
+      },
+      {
+        "start": 20.9400625,
+        "end": 28.5236875,
+        "text": "Xeyr, çoxlu şəkil və onların təsviri əsasında bir model qurulur. Model qulaqların formasını və başqa əlamətləri tanımağı öyrənir.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 29.1799375,
+        "end": 35.1155625,
+        "text": "Sonra bu modeli əvvəllər görmədiyi şəkillərlə yoxlayırıq. Bunun üçün məlumatın bir hissəsini sınağa ayırırıq.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 35.7718125,
+        "end": 39.10975,
+        "text": "Şəkil qaranlıq olsa, model yenə düzgün cavab verəcək?",
+        "role": "student",
+        "speaker": 2
+      },
+      {
+        "start": 39.766,
+        "end": 44.2679375,
+        "text": "Hər zaman yox. Təlim üçün seçilən məlumat müxtəlif şəraitləri əhatə etməlidir.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 44.9241875,
+        "end": 49.9011875,
+        "text": "Beləliklə, bu gün modelin nümunələrdən öyrəndiyini və yeni məlumatla sınaqdan keçirildiyini gördük.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 50.5574375,
+        "end": 55.7486875,
+        "text": "Növbəti dərs üçün gündəlik həyatdan iki nümunə tapın və modelə hansı məlumatın lazım olduğunu izah edin.",
+        "role": "teacher",
+        "speaker": 1
+      }
+    ],
+    "duration": 56.4049375,
+    "audio": "/demo0.mp3",
+    "sample": true
+  },
+  {
+    "id": "demo1",
+    "title": "Verilənlər bazasının əsasları",
+    "subject": "İnformasiya texnologiyaları",
+    "topics": "cədvəl, sütun, əsas açar, əlaqə",
+    "icon": "database",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.6915625,
+        "text": "Bu gün verilənlər bazasında məlumatların necə təşkil olunduğuna baxacağıq.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 4.3478125,
+        "end": 8.9951875,
+        "text": "Əvvəlcə universitetdə tələbələr haqqında məlumat saxlayan bir cədvəl təsəvvür edin.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 9.6514375,
+        "end": 13.510625,
+        "text": "Hər sətir bir tələbəni göstərir. Hər sütun isə bir xüsusiyyətə uyğun gəlir.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 14.166875,
+        "end": 17.874875,
+        "text": "Məsələn, ad, soyad və qəbul ili ayrı sütunlarda saxlanıla bilər.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 18.531125,
+        "end": 22.2399375,
+        "text": "İki tələbənin adı və soyadı eyni olsa, onları necə ayırarıq?",
+        "role": "student",
+        "speaker": 2
+      },
+      {
+        "start": 22.8961875,
+        "end": 27.4804375,
+        "text": "Hər tələbəyə fərqli nömrə verə bilərik. Bu nömrə cədvəlin əsas açarı ola bilər.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 28.1366875,
+        "end": 33.0505625,
+        "text": "Əsas açar hər bir sətri birmənalı müəyyən edir. Eyni nömrədən iki dəfə istifadə etmək olmaz.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 33.7068125,
+        "end": 38.9475,
+        "text": "Nəticə olaraq, məlumatları saxlamazdan əvvəl hər sətri necə tanıyacağımızı dəqiqləşdirməliyik.",
+        "role": "teacher",
+        "speaker": 1
+      }
+    ],
+    "duration": 39.60375,
+    "audio": "/demo1.mp3",
+    "sample": true
+  },
+  {
+    "id": "demo2",
+    "title": "Diferensial hesab",
+    "subject": "Ali riyaziyyat",
+    "topics": "törəmə, sürət, qrafik",
+    "icon": "sigma",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.2465625,
+        "text": "Dərsimizin məqsədi törəmənin fiziki mənasını başa düşməkdir.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 3.9028125,
+        "end": 6.2924375,
+        "text": "Bir avtomobilin düz yolda hərəkət etdiyini düşünün.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 6.9486875,
+        "end": 10.19525,
+        "text": "Müəyyən müddətdə gedilən yolu həmin müddətə bölsək, orta sürəti alırıq.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 10.8515,
+        "end": 13.0763125,
+        "text": "Bəs bir andakı sürəti necə hesablaya bilərik?",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 13.7325625,
+        "end": 16.2701875,
+        "text": "Vaxt aralığını daha kiçik götürmək olarmı?",
+        "role": "student",
+        "speaker": 2
+      },
+      {
+        "start": 16.9264375,
+        "end": 21.3595625,
+        "text": "Bəli, zaman aralığını tədricən azaldırıq və alınan nisbətin limitinə baxırıq.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 22.0158125,
+        "end": 25.8391875,
+        "text": "Məsələn, yol zamanın kvadratı ilə dəyişirsə, sürət zamanın iki misli olur.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 26.4954375,
+        "end": 30.5495625,
+        "text": "Qrafik üzərində həmin qiymət uyğun nöqtədə çəkilmiş toxunanın meyl əmsalıdır.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 31.2058125,
+        "end": 34.3370625,
+        "text": "Beləliklə, törəmə funksiyanın ani dəyişmə sürətini ifadə edir.",
+        "role": "teacher",
+        "speaker": 1
+      }
+    ],
+    "duration": 34.9933125,
+    "audio": "/demo2.mp3",
+    "sample": true
+  },
+  {
+    "id": "demo3",
+    "title": "Bazar tarazlığı və qiymət",
+    "subject": "Mikroiqtisadiyyat",
+    "topics": "tələb, təklif, tarazlıq",
+    "icon": "chart",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.11475,
+        "text": "Bu dərsdə tələb və təklifin bazar qiymətinə təsirini araşdırırıq.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 3.771,
+        "end": 8.863375,
+        "text": "Qiymət artdıqda digər şərtlər dəyişməz qalarsa alıcılar adətən daha az məhsul almaq istəyirlər.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 9.519625,
+        "end": 12.832125,
+        "text": "Satıcılar isə bu qiymətə daha çox məhsul təklif etməyə hazır olurlar.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 13.488375,
+        "end": 16.405375,
+        "text": "Məsələn, meyvə bazarında yay aylarında məhsulun miqdarı artır.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 17.061625,
+        "end": 20.7366875,
+        "text": "Tələb eyni qalsa, daha çox məhsul satmaq üçün qiymət aşağı düşə bilər.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 21.3929375,
+        "end": 26.633625,
+        "text": "Alıcıların almaq istədiyi miqdar satıcıların satmaq istədiyi miqdara bərabər olanda tarazlıq yaranır.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 27.289875,
+        "end": 32.36575,
+        "text": "Yekun olaraq qiyməti təhlil edərkən həm alıcının, həm də satıcının davranışını nəzərə alırıq.",
+        "role": "teacher",
+        "speaker": 1
+      }
+    ],
+    "duration": 33.022,
+    "audio": "/demo3.mp3",
+    "sample": true
+  },
+  {
+    "id": "demo4",
+    "title": "İşığın sınması",
+    "subject": "Ümumi fizika",
+    "topics": "işıq, su, sürət, bucaq",
+    "icon": "atom",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.5596875,
+        "text": "Bu gün işığın bir mühitdən digərinə keçərkən necə yayıldığını öyrənirik.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 4.2159375,
+        "end": 7.165875,
+        "text": "Məsələn, su dolu stəkana qoyulmuş qələmə kənardan baxın.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 7.822125,
+        "end": 11.9120625,
+        "text": "Qələm suyun səthində sınmış kimi görünür. Sizcə, bunun səbəbi nədir?",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 12.5683125,
+        "end": 15.027875,
+        "text": "Su işığın istiqamətini dəyişə bilərmi?",
+        "role": "student",
+        "speaker": 2
+      },
+      {
+        "start": 15.684125,
+        "end": 18.46925,
+        "text": "Düzdür, işıq havadan suya keçəndə onun sürəti azalır.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 19.1255,
+        "end": 21.8776875,
+        "text": "Şüa səthə maili düşürsə, yayılma istiqaməti də dəyişir.",
+        "role": "teacher",
+        "speaker": 1
+      },
+      {
+        "start": 22.5339375,
+        "end": 26.904,
+        "text": "Buna işığın sınması deyilir. İşıq səthə perpendikulyar düşdükdə istiqamət dəyişmir.",
+        "role": "teacher",
+        "speaker": 1
+      }
+    ],
+    "duration": 27.56025,
+    "audio": "/demo4.mp3",
+    "sample": true
+  }
+]

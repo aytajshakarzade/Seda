@@ -1,0 +1,11 @@
+.venv
+node_modules
+dist
+models
+__pycache__
+.git
+.env
+*.log
+.ruff_cache
+
+public/runtime
